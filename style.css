@@ -1,0 +1,27 @@
+ul li::marker{
+    content: "✔";
+}
+ol > li{
+    counter-increment: li;
+}
+ol > li::marker{
+    content: counter(li);
+}
+.context::first-letter{
+
+    font-size: 2rem;
+    color: rgba(0, 0, 255, 0.758);
+}
+
+p::first-line{
+    background-color: rgb(78, 115, 184);
+    color: aliceblue;
+}
+
+::selection{
+    background-color: green;
+    color: rgb(255, 255, 255);
+}
+input::placeholder{
+    color: rgb(142, 206, 206);
+}
